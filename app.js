@@ -470,7 +470,7 @@ function renderRoutine(){
   ].forEach(function(r){
     el.appendChild(h('div',{class:'row'},
       h('div',{class:'row-top'},
-        h('div',{class:'unit', style:'font-size:12.5px', text:r[1]}),
+        h('div',{class:'unit', style:'font-size:15px', text:r[1]}),
         h('div',{class:'badge', text:r[0]})
       )
     ));
@@ -620,9 +620,9 @@ function renderCal(){
     var on=d===selDate;
     box.appendChild(h('button',{class:'chip'+(on?' on':''), onclick:function(){ selDate=d; renderCal(); },
       style:'flex:1 1 0;min-width:0;padding:7px 3px;border-radius:13px'},
-      h('div',{style:'font-size:11px;font-weight:800;opacity:.8', text:wdOf(d)}),
-      h('div',{style:'font-size:12.5px;font-weight:900', text:mdOf(d)}),
-      h('div',{style:'font-size:9.5px;font-weight:800;height:12px;opacity:.85', text:n?('●'+n):''})
+      h('div',{style:'font-size:12.5px;font-weight:800;opacity:.8', text:wdOf(d)}),
+      h('div',{style:'font-size:14.5px;font-weight:900', text:mdOf(d)}),
+      h('div',{style:'font-size:10.5px;font-weight:800;height:14px;opacity:.85', text:n?('●'+n):''})
     ));
   });
   renderCalDay();
@@ -1105,7 +1105,7 @@ function renderWork(){
     off.appendChild(h('div',{class:'row'},
       h('div',{class:'row-top'},
         h('div',{class:'sub', text:r[0]}),
-        h('div',{class:'unit', style:'font-size:12.5px;text-align:right', text:r[1]})
+        h('div',{class:'unit', style:'font-size:15px;text-align:right', text:r[1]})
       )
     ));
   });
