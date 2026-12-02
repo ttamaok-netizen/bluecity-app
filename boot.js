@@ -44,6 +44,8 @@
         if (!r.ok) throw new Error('데이터를 불러오지 못했습니다 (HTTP ' + r.status + ')');
         return r.json();
       });
+      /* 한 번 실패하면 다음 시도에서 다시 받아 오도록 비운다 */
+      envPromise.catch(function () { envPromise = null; });
     }
     return envPromise;
   }

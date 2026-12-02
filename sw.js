@@ -1,5 +1,5 @@
 /* 블루시티 업무앱 PWA 서비스워커 — 셸 오프라인 캐시 */
-const CACHE = 'bluecity-pwa-1';
+const CACHE = 'bluecity-pwa-202612021911';
 const BASE = self.registration.scope;
 const ASSETS = ['./', './index.html', './app.js', './boot.js', './manifest.json',
                 './data.enc.json', './icons/icon-192.png', './icons/icon-512.png',
